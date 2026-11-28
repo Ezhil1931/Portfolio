@@ -1,0 +1,114 @@
+.contact {
+    margin-top: 60px;
+    width: 100%;
+    background-color: #00224D;
+    padding: 60px 20px 40px;
+    box-sizing: border-box;
+    --mask:
+        radial-gradient(51.61px at 50% 72px, #000 99%, #0000 101%) calc(50% - 60px) 0/120px 100%,
+        radial-gradient(51.61px at 50% -42px, #0000 99%, #000 101%) 50% 30px/120px 100% repeat-x;
+    -webkit-mask: var(--mask);
+    mask: var(--mask);
+}
+
+.contact-inner {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-title {
+    padding: 10px 0 20px;
+}
+
+.contact-title h2 {
+    padding: 8px 20px;
+    width: fit-content;
+    font-size: 1.1rem;
+    background-color: #FF7E00;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+.con-list {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+.con-list li {
+    list-style: none;
+}
+
+.con-list li a {
+    text-decoration: none;
+    color: black;
+    font-size: 0.88rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    padding: 9px 18px;
+    background-color: #FF7E00;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 8px 0 8px 0;
+    transition: transform 0.2s, background-color 0.2s;
+    white-space: nowrap;
+    min-width: 130px;
+    justify-content: center;
+}
+
+.con-list li a:hover {
+    background-color: #e06a00;
+    transform: scale(1.05);
+}
+
+#con-icon,
+#con-icon1 {
+    transition: 0.2s;
+    font-size: 1em;
+}
+
+.con-list li:hover #con-icon {
+    animation: shake linear infinite 0.3s;
+}
+
+.con-list li:hover #con-icon1 {
+    transform: scale(1.25);
+}
+
+@keyframes shake {
+    0%   { transform: rotate(20deg); }
+    50%  { transform: rotate(-20deg); }
+    100% { transform: rotate(20deg); }
+}
+
+.contact-footer {
+    text-align: center;
+    margin-top: 30px;
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 0.78rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ── Mobile ───────────────────────────────────── */
+@media screen and (max-width: 500px) {
+    .con-list {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .con-list li a {
+        font-size: 0.95rem;
+        padding: 12px 20px;
+        min-width: unset;
+        border-radius: 10px 0 10px 0;
+    }
+}

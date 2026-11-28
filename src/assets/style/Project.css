@@ -1,0 +1,133 @@
+.project-title {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 0 10px;
+}
+
+.project-title h2 {
+    padding: 8px 20px;
+    width: fit-content;
+    font-size: 1.1rem;
+    background-color: #FF7E00;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+.project-list {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 24px 0 40px;
+}
+
+.project-card {
+    background-color: #00224D;
+    border-radius: 20px;
+    border: 2px solid #edf112;
+    box-shadow: 0 0 14px rgb(142, 10, 230);
+    padding: 22px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    color: white;
+    min-height: 190px;
+    box-sizing: border-box;
+}
+
+.project-card:hover {
+    transform: scale(0.97);
+}
+
+.project-card h3 {
+    font-size: 1rem;
+    background-color: rgb(142, 10, 230);
+    padding: 6px 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.project-card h4 {
+    font-size: 0.88rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    line-height: 1.55;
+    color: #ddd;
+}
+
+.project-card h5 {
+    font-size: 0.85rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+
+.project-card a {
+    text-decoration: none;
+    color: #edf112;
+    border-bottom: 2px solid #FF7E00;
+    transition: color 0.2s;
+}
+
+.project-card a:hover {
+    color: #FF7E00;
+}
+
+/* Loading state */
+.loading {
+    background-color: #00224D;
+    border-radius: 20px;
+    border: 2px solid #edf112;
+    box-shadow: 0 0 14px rgb(142, 10, 230);
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    min-width: 200px;
+}
+
+.loading h3 {
+    font-size: 1.1rem;
+}
+
+.loading h4 {
+    font-size: 0.9rem;
+    color: #ccc;
+    font-weight: 400;
+}
+
+.load {
+    width: 48px;
+    height: 48px;
+    border: 4px solid transparent;
+    border-radius: 50%;
+    border-right-color: #edf112;
+    border-left-color: rgb(110, 1, 110);
+    animation: load linear infinite 1s;
+}
+
+@keyframes load {
+    0%   { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* ── Mobile ───────────────────────────────────── */
+@media screen and (max-width: 600px) {
+    .project-list {
+        grid-template-columns: 1fr;
+        width: 92%;
+    }
+}
